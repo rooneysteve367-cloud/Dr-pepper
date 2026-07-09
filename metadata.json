@@ -1,0 +1,6 @@
+{
+  "name": "Dr Pepper - One of a Kind Experience",
+  "description": "An immersive, award-winning interactive brand showcase, flavor experience, and digital campaign for Dr Pepper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

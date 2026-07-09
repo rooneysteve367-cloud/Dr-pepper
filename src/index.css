@@ -1,0 +1,141 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;700;900&family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+
+  --color-brand-maroon: #1A0000;
+  --color-brand-cream: #F5F5DC;
+  --color-brand-gold: #D4AF37;
+  --color-brand-red: #711F25;
+  --color-brand-darkred: #2D0A0E;
+  --color-brand-darkest: #0F0000;
+
+  --color-amber-50: #FCF9EC;
+  --color-amber-100: #F7F1D0;
+  --color-amber-200: #EFE2A1;
+  --color-amber-300: #E6D06D;
+  --color-amber-400: #DEBF4B;
+  --color-amber-500: #D4AF37; /* Immersive UI gold */
+  --color-amber-600: #B29026;
+  --color-amber-700: #8C701B;
+  --color-amber-800: #6B5515;
+  --color-amber-900: #52400F;
+  --color-amber-950: #382B0A;
+
+  --color-cream: #F5F5DC;
+}
+
+/* Global resets and layout alignments matching the Immersive UI design */
+html, body {
+  background-color: #1A0000 !important;
+  color: #F5F5DC !important;
+  font-family: "Outfit", ui-sans-serif, system-ui, sans-serif !important;
+}
+
+/* Support selection state from Design specs */
+::selection {
+  background-color: #D4AF37 !important;
+  color: #1A0000 !important;
+}
+
+/* Remap existing section and card background colors to the Immersive UI colors */
+section, 
+.bg-\[\#0C0204\], 
+.bg-\[\#0F0206\], 
+.bg-\[\#0A0204\], 
+.bg-\[\#0F0000\] {
+  background-color: #1A0000 !important;
+}
+
+/* Footer layout coloring */
+footer, #brand-footer {
+  background-color: #0F0000 !important;
+  border-top-color: rgba(113, 31, 37, 0.4) !important;
+}
+
+/* Secondary cards / interactive panels */
+.bg-\[\#120306\], .bg-\[\#1C050B\] {
+  background-color: #2D0A0E !important;
+  border-color: rgba(113, 31, 37, 0.4) !important;
+}
+
+/* Semi-transparent panel mappings */
+.bg-black\/40 {
+  background-color: rgba(15, 0, 0, 0.6) !important;
+}
+.bg-white\/5 {
+  background-color: rgba(113, 31, 37, 0.25) !important;
+}
+
+/* Map general text opacity classes to cream instead of white */
+.text-cream\/80 { color: rgba(245, 245, 220, 0.8) !important; }
+.text-cream\/70 { color: rgba(245, 245, 220, 0.7) !important; }
+.text-cream\/95 { color: rgba(245, 245, 220, 0.95) !important; }
+.text-cream\/40 { color: rgba(245, 245, 220, 0.4) !important; }
+
+/* Interactive hovers */
+.hover\:bg-white\/10:hover, 
+.hover\:bg-white\/5:hover {
+  background-color: #711F25 !important;
+}
+
+/* Remap generic borders to luxury brand red/burgundy (#711F25) */
+.border-white\/5 {
+  border-color: rgba(113, 31, 37, 0.3) !important;
+}
+.border-white\/10 {
+  border-color: rgba(113, 31, 37, 0.5) !important;
+}
+.border-white\/15, .border-white\/20, .border-white\/25 {
+  border-color: rgba(113, 31, 37, 0.6) !important;
+}
+
+/* Text gradients override to use brand gold (#D4AF37) to white/cream */
+.text-gradient {
+  background-image: linear-gradient(to right, #D4AF37, #FFFFFF) !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Form input styling overrides */
+input[type="text"], 
+input[type="email"] {
+  background-color: #0F0000 !important;
+  border-color: rgba(113, 31, 37, 0.8) !important;
+  color: #F5F5DC !important;
+}
+input[type="text"]:focus, 
+input[type="email"]:focus {
+  border-color: #D4AF37 !important;
+}
+
+/* Smooth customized Webkit scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #0F0000;
+}
+::-webkit-scrollbar-thumb {
+  background: #711F25;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #D4AF37;
+}
+
+/* Custom gold-hued drop shadows instead of amber/orange ones to align with the Immersive UI theme specs */
+[class*="shadow-[0_4px_20px_rgba(217"], 
+[class*="shadow-[0_4px_25px_rgba(217"], 
+[class*="shadow-[0_8px_30px_rgba(217"], 
+[class*="shadow-[0_8px_35px_rgba(217"] {
+  box-shadow: 0 8px 30px rgba(212, 175, 55, 0.25) !important;
+}
+
+/* Subtle filter-based hover feedback for premium clickable interactive components */
+button:hover {
+  filter: brightness(1.1);
+}
